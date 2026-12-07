@@ -1,6 +1,6 @@
 ### Hi, I'm Mingjun (Eddie) Wu
 
-MS in Data Science (thesis track) at Harvard · BA in Mathematics and Computer Science, NYU
+MS in Data Science at Harvard · BA in Mathematics and Computer Science, NYU
 
 I study how multimodal agents and world models use memory of what they have seen and done:
 when memory is actually needed, and how to tell whether it is what helped.
